@@ -56,6 +56,14 @@ export const toolGroups: ToolGroup[] = [
         tags: ["单位", "汇率", "倒计时", "番茄钟"],
         badge: "日常类",
       },
+      {
+        id: "photo-scanner",
+        title: "拍照扫描",
+        description: "拍照或选图后自动矫正边缘、去阴影，本地生成 PDF，数据不出浏览器。",
+        href: "/scanner.html",
+        tags: ["扫描", "PDF", "身份证", "去阴影"],
+        badge: "扫描类",
+      },
     ],
   },
   {
