@@ -41,7 +41,7 @@ export function Contact() {
         <div className="mx-auto max-w-3xl text-center">
           <BookOpen className="mx-auto h-7 w-7 text-brand-accent" />
           <h2 className="mt-5 text-2xl font-bold tracking-tight">项目技术笔记</h2>
-          <p className="mt-3 text-gray-400">Docker 部署、Git 操作、Cloudflare Tunnel 与 AI 智能体技能文档实践记录。</p>
+          <p className="mt-3 text-gray-400">Docker、Git、Cloudflare Tunnel、AI 智能体技能文档与 GitHub 自部署项目实践记录。</p>
           <Link to="/blog" className="mt-8 inline-flex bg-brand-accent px-5 py-3 font-medium text-zinc-950 transition hover:bg-brand-accent-hover">
             查看笔记
           </Link>

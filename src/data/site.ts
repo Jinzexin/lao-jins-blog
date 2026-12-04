@@ -1,5 +1,6 @@
 import agentSkillDocPrompt from "./materials/agent-skill-doc-prompt.md?raw";
 import cloudflareTunnel from "./materials/cloudflare-tunnel.md?raw";
+import githubVerifiedProjects from "./materials/github-verified-projects.md?raw";
 import dockerCommands from "./materials/docker-commands.md?raw";
 import gitCheatsheet from "./materials/git-cheatsheet.md?raw";
 
@@ -131,6 +132,7 @@ export const articles = [
   { id: "docker-commands", title: "Docker 部署常用命令", summary: "汇总镜像、容器、Compose、网络与卷等 Docker 部署场景的常用命令。", tags: ["Docker", "运维"], readTime: "10 分钟", body: dockerCommands },
   { id: "git-cheatsheet", title: "Git 常用操作速查表", summary: "集中记录 Git 配置、分支、提交、远程仓库及撤销操作的常用指令。", tags: ["Git", "工具"], readTime: "8 分钟", body: gitCheatsheet },
   { id: "agent-skill-doc-prompt", title: "生成中文智能体技能文档提示词（v2）", summary: "v2 版本：区分生成/运行阶段，新增清单确认、交接契约、统一退出码和自动化校验脚本，把业务流程整理成可复用、可交接的智能体技能包。", tags: ["AI", "提示词"], readTime: "15 分钟", body: agentSkillDocPrompt },
+  { id: "github-verified-projects", title: "GitHub 通过验证好用的项目", summary: "实际部署过的开源项目清单：LibreTV 影视聚合、LX Web 音乐播放器、cloud-mail 自部署邮箱、magpie AI 网关，含技术栈和核心功能。", tags: ["GitHub", "自部署"], readTime: "5 分钟", body: githubVerifiedProjects },
   { id: "cloudflare-tunnel", title: "Cloudflare Tunnel 本地服务暴露公网完整操作笔记", summary: "无需公网 IP 或端口映射，使用 Cloudflare Tunnel 将本地服务安全发布到公网。", tags: ["Cloudflare", "运维"], readTime: "12 分钟", body: cloudflareTunnel },
 ];
 
